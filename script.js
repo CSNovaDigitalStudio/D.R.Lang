@@ -35,15 +35,16 @@ filterButtons.forEach((button) => {
 });
 
 // Make every product card an enquiry link without changing its design.
-// The WhatsApp message names the exact product the visitor selected.
+// Name the selected product, and include its brand only if listed.
 const WHATSAPP_NUMBER = '27603124739';
 
 productCards.forEach((card) => {
   const title = card.querySelector('.product-info h3')?.textContent.trim();
   if (!title) return;
 
-  const brand = card.querySelector('.product-tag')?.textContent.trim() || 'Product';
-  const message = `Hello, I am interested in ${title} from ${brand}. Please send me more information, pricing and availability.`;
+  const brand = card.querySelector('.product-tag:not([data-collection])')?.textContent.trim();
+  const product = brand ? `${title} from ${brand}` : title;
+  const message = `Hello, I am interested in ${product}. Please send me more information, pricing and availability.`;
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 
   card.classList.add('product-card-clickable');
