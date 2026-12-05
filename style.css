@@ -17,3 +17,10 @@
 .product-card-clickable:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
 .product-enquire{display:inline-block;margin-top:15px;padding-top:10px;border-top:1px solid var(--line);font-size:10px;font-weight:700;letter-spacing:.025em;color:var(--forest)}
 .product-card-clickable:hover .product-enquire{color:#9b782f}
+
+/* Real product photography and labelled spaces for products without a photo. */
+.hero-product-photo > img{object-fit:contain;background:#f8f7f0}
+.product-photo--real img{mix-blend-mode:normal}
+.product-photo--empty{display:grid;place-items:center;background:linear-gradient(145deg,#f5f2e8,#e7ecdf)}
+.product-photo-empty{display:grid;justify-items:center;gap:6px;color:#53634f;font-size:11px;text-align:center}
+.product-photo-empty > span{font-size:26px;line-height:1;color:#8a784e}
