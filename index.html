@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=catalogue-text">
+  <style>
+    .product-photo--illustration { display: grid; align-items: center; }
+    .product-photo--illustration img { width: 100%; height: auto; max-height: 100%; }
+    .product-info .image-note { margin-top: 8px; font-size: 10px; color: #53634f; }
+  </style>
 </head>
 <body>
   <div class="announcement">
@@ -84,8 +89,8 @@
       </div>
       <div class="product-grid">
         <article class="product-card" data-category="care">
-          <div class="product-photo product-photo--empty"><span class="product-photo-empty"><span aria-hidden="true">◇</span>Photo not available</span><span class="product-tag">D.R Lang</span></div>
-          <div class="product-info"><div class="product-type">PERSONAL CARE</div><h3>Ginger & Peppermint Tummy Ache Relief Ointment</h3><p>Ginger and peppermint ointment, presented as part of the D.R Lang natural-care range.</p></div>
+          <div class="product-photo product-photo--real product-photo--illustration"><img src="ginger-peppermint-ingredients.webp" alt="Illustration of ginger slices, peppermint leaves and shea nuts" loading="lazy" decoding="async"><span class="product-tag">D.R Lang</span></div>
+          <div class="product-info"><div class="product-type">PERSONAL CARE</div><h3>Ginger & Peppermint Tummy Ache Relief Ointment</h3><p>Ginger and peppermint ointment from the D.R Lang personal-care range.</p><p class="image-note">Ingredient illustration</p></div>
         </article>
         <article class="product-card" data-category="care">
           <div class="product-photo product-photo--empty"><span class="product-photo-empty"><span aria-hidden="true">◇</span>Photo not available</span><span class="product-tag">D.R Lang</span></div>
@@ -103,9 +108,13 @@
           <div class="product-photo product-photo--real"><img src="assets/ginger-peppermint-butter.webp" alt="D.R Lang ginger, coconut butter, shea butter and peppermint oil tub" loading="lazy" decoding="async"><span class="product-tag">D.R Lang</span></div>
           <div class="product-info"><div class="product-type">NATURAL CARE</div><h3>Ginger, Coconut Butter, Shea Butter & Peppermint Essential Oil</h3><p>A multi-ingredient natural-care product shown in the D.R Lang range.</p></div>
         </article>
+        <article class="product-card" data-category="care">
+          <div class="product-photo product-photo--real product-photo--illustration"><img src="turmeric-shea-beeswax-ingredients.webp" alt="Illustration of turmeric, shea butter and beeswax" loading="lazy" decoding="async"><span class="product-tag">D.R Lang</span></div>
+          <div class="product-info"><div class="product-type">SKIN CARE</div><h3>Turmeric, Shea Butter &amp; Beeswax</h3><p>A skin-care blend made with turmeric, shea butter and beeswax. Ask the team about sizes and availability.</p><p class="image-note">Ingredient illustration</p></div>
+        </article>
         <article class="product-card" data-category="wellness">
-          <div class="product-photo product-photo--empty"><span class="product-photo-empty"><span aria-hidden="true">◇</span>Photo not available</span><span class="product-tag" data-collection>Wellness collection</span></div>
-          <div class="product-info"><div class="product-type">HERBAL WELLNESS</div><h3>Buchu & Rooibos Health Drink</h3><p>A herbal drink featuring buchu and rooibos.</p></div>
+          <div class="product-photo product-photo--real product-photo--illustration"><img src="buchu-rooibos-ingredients.webp" alt="Illustration of buchu leaves and a cup of rooibos" loading="lazy" decoding="async"><span class="product-tag" data-collection>Wellness collection</span></div>
+          <div class="product-info"><div class="product-type">HERBAL WELLNESS</div><h3>Buchu & Rooibos Health Drink</h3><p>A herbal drink featuring buchu and rooibos.</p><p class="image-note">Ingredient illustration</p></div>
         </article>
         <article class="product-card" data-category="natural">
           <div class="product-photo product-photo--real"><img src="assets/multifloral-honey.webp" alt="N&N multifloral honey jar" loading="lazy" decoding="async"><span class="product-tag" data-collection>Wellness collection</span></div>
